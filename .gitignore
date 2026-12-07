@@ -1,0 +1,29 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+error_log
+
+# Local environment and secrets
+.env
+.env.*
+
+# Dependency folders
+node_modules/
+vendor/composer/
+
+# Database dumps made on your own machine
+*.sqlite
+*.sqlite3

@@ -1,0 +1,48 @@
+body {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+.app-navbar {
+  background-color: #1b3a5c;
+}
+
+.app-footer {
+  background-color: #e9edf2;
+  color: #5b6672;
+}
+
+.required-mark {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+.card {
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.table th {
+  white-space: nowrap;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+@media (max-width: 576px) {
+  main {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+
+  .card-body {
+    padding: 1rem !important;
+  }
+}
